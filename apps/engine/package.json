@@ -1,0 +1,20 @@
+{
+  "name": "@workflow/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@workflow/nodes": "file:../../packages/workflow-nodes",
+    "@workflow/schema": "file:../../packages/workflow-schema"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.7",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

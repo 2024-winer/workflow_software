@@ -1,0 +1,16 @@
+{
+  "name": "workflow-arranger",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev:web": "npm --workspace @workflow/web run dev --",
+    "dev:api": "npm --workspace @workflow/api run dev --",
+    "dev:engine": "npm --workspace @workflow/engine run dev --"
+  }
+}
